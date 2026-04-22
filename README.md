@@ -1,0 +1,1 @@
+The Student Result Management System is a software application designed to manage student academic results in an easy and organized way. It helps schools, colleges, and educational institutions store student information, subject details, marks, grades, and final results digitally.
